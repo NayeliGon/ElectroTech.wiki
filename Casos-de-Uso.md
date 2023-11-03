@@ -1,0 +1,5 @@
+Iniciar Sesión (Login): En este caso de uso, un usuario intenta iniciar sesión en el sistema proporcionando un correo y una contraseña válidos. El sistema autentica al usuario y le permite acceder a su cuenta.
+Registrar Cliente: Un empleado utiliza este caso de uso para agregar un nuevo cliente al sistema. El empleado ingresa la información del cliente, como nombre del representante, nombre de la empresa, correo y número de contacto, y la guarda en la base de datos del sistema.
+Buscar Producto: Un usuario, ya sea un empleado o un cliente, utiliza este caso de uso para buscar un producto en el catálogo. El usuario filtra por categorias y el sistema muestra los resultados coincidentes.
+Generar Cotización: Un empleado genera una cotización para un cliente. Selecciona productos del catálogo, especifica cantidades y agrega los productos a la cotización. El sistema calcula automáticamente el total y crea el documento de cotización.
+Editar Cotización: Este caso de uso permite a un empleado modificar una cotización existente en caso de cambios o actualizaciones. El empleado puede agregar, eliminar o ajustar productos en la cotización y guardar los cambios.
