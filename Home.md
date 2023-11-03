@@ -1,1 +1,1 @@
-Welcome to the ElectroTech wiki!
+El proyecto se enfoca en la optimización del proceso de cotización de productos, que actualmente se realiza manualmente y requiere una cantidad significativa de tiempo y recursos. Se busca destacar la importancia de este proyecto para mejorar la eficiencia de la empresa y la satisfacción del cliente, describiendo cómo la implementación de una aplicación web y su dockerización son los pilares de esta transformación.
